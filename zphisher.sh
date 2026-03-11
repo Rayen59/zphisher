@@ -7,7 +7,7 @@
 
 
 ##                   GNU GENERAL PUBLIC LICENSE
-##                    Version 3, 29 June 2007
+printf "  \e[1;92m[\e[0m\e[1;77m::\e[0m\e[1;92m]\e[0m\e[1;93m Created by Med Rayen Bouazizi \e[1;92m[\e[0m\e[1;77m::\e[0m\e[1;92m]\e[0m\n"
 ##
 ##    Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
 ##    Everyone is permitted to copy and distribute verbatim copies
@@ -213,7 +213,7 @@ banner() {
 		${ORANGE}      | |                                
 		${ORANGE}      |_|                ${RED}Version : ${__version__}
 
-		${GREEN}[${WHITE}-${GREEN}]${CYAN} Tool Created by htr-tech (tahmid.rayat)${WHITE}
+		${GREEN}[${WHITE}-${GREEN}]${CYAN} Tool Created by Med Rayen Bouazizi${WHITE}
 	EOF
 }
 
